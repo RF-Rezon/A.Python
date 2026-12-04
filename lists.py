@@ -1,4 +1,4 @@
-names = ['mithil','rocky','reza','rezon']
+names = ['mithil','rocky','reza','rezon', 'shojib']
 
 def greetings (n):
 	for i in n:
