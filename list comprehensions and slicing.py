@@ -34,5 +34,23 @@ print("\nHere are the last three players on my team:")
 for player in players[-3:]:
 	print(player.title())
 
+my_foods = ['pizza', 'falafel', 'carrot cake']
+friend_foods = my_foods[:]
 
+my_foods.append('cannoli')
+friend_foods.append('ice cream')
+
+print("My favorite foods are:")
+print(my_foods)
+
+print("My friends favorite foods are:")
+print(friend_foods)
+
+friend_foods = my_foods   # wrong approach . 
+
+my_foods.append('cannoli')
+friend_foods.append('ice cream')
+
+print("My favorite foods are:")
+print(friend_foods)
 
